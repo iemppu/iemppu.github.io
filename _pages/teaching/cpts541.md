@@ -68,7 +68,7 @@ The calendar schedule, including holidays and presentation dates, is provided in
 | 10 | \[MM\] Multimodal Reasoning | [Slides](https://drive.google.com/file/d/1LPrbZNtyjM4r6NGLtah4nM0hXO9TLbNh/view?usp=sharing) |
 | 11 | \[Embodied\] Embodied Intelligence | [Slides](https://drive.google.com/file/d/1uFQWUsMKmFVG9H9HZT-zXpSIIcsXAtx_/view?usp=sharing) |
 | 12 | \[VLA\] Visual-Language-Action Models | [Slides](https://drive.google.com/file/d/1l_1lN5P7_9J7QS3Vbo4NO-N25uHFGWgN/view?usp=sharing) |
-| 13 | \[ReliableAI\] Reliability, Evaluation, and Deployment |  |
+| 13 | \[ReliableAI\] Reliability, Evaluation, and Deployment | [Slides](https://drive.google.com/file/d/1aRyBB5LI_AS9mXo-okgLFoZnE1mqqn2l/view?usp=sharing) |
 
 
 ## Assignment Materials
