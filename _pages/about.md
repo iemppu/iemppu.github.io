@@ -13,7 +13,7 @@ profile:
     Office: EME 123<br>
     Office Hour (Fall 2026): 12:30PM–1:30PM,<br>
     Wed, 8/24 - 12/4<br>
-    <a href="https://calendly.com/yanyan-tju/office-hour-spring-2026">Book An Office Hour</a><br><br>
+    <a href="https://calendly.com/yanyan-tju/yan-s-office-hour">Book An Office Hour</a><br><br>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
