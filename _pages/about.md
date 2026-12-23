@@ -11,8 +11,9 @@ profile:
   # image_circular: false # crops the image to make it circular
   more_info: >
     Office: EME 123<br>
-    Office Hour (Fall 2026): 12:30PM–1:30PM,<br>
-    Wed, 8/24 - 12/4<br>
+    Office Hours (Spring 2027)<br>
+    Tuesdays, Jan 19 to Apr 30<br>
+    11:30 AM to 12:30 PM PT<br>
     <a href="https://calendly.com/yanyan-tju/yan-s-office-hour">Book An Office Hour</a><br><br>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
