@@ -17,7 +17,7 @@ Click each course for detailed information, including syllabus, schedule and res
 
 
 -- [CPTS 434/534 Neural Network Design and Application](/teaching/cpts434/). 
-   Spring, 2021 - 2026
+   Spring, 2021 - 2027
 
 
 
